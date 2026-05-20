@@ -59,7 +59,7 @@ void setPWM(uint8_t dutyCyc){
 
   TCCR0A |= ( (1 << COM0A1));
   TCCR0A |= ( (1<<WGM00) | (1<<WGM01));
-  OCR0A =  (int)((255 *dutyCyc)/100);
+  OCR0A = ((255 *dutyCyc)/100);
   TCCR0B |= (1 << CS00); //prescaler
 }
 
